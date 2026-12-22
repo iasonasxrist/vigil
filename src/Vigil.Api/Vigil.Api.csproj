@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- Runs on .NET 8 where it is installed, and on a newer .NET where it is not. -->
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Vigil.Api</RootNamespace>
+    <Version>0.1.0</Version>
+    <!-- Dates and numbers read the same on every machine ("9 Dec 2026", "1,284"). -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Vigil.Tests" />
+  </ItemGroup>
+
+</Project>

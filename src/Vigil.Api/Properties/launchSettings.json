@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "Vigil": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    },
+    "Vigil (demo data)": {
+      "commandName": "Project",
+      "commandLineArgs": "--demo",
+      "launchBrowser": false,
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    }
+  }
+}

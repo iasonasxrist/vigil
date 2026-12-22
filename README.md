@@ -8,12 +8,11 @@ Data Factory, Key Vault, storage account, database, Redis cache, Service Bus nam
 its watch list. It checks them when you open it and every 15 minutes, and puts whatever's wrong at
 the top. It signs in with your own `az login`, only reads, and keeps no credentials.
 
-It is modelled on [Lamplighter](https://github.com/ChadHoldens/Lamplighter), a desktop app by
-Chad Holden; see [NOTICE.md](NOTICE.md).
-
 ## Quick guide
 
-[Watch the Vigil quick guide video](Vigil%20quick%20guide.mp4).
+https://github.com/user-attachments/assets/f44da072-0357-454b-a388-ee1645e55c88
+
+[Download the quick guide video](Vigil%20quick%20guide.mp4).
 
 ## Run it
 
@@ -114,5 +113,9 @@ read Azure refused.
 
 ## Not included
 
-Lamplighter's SSH server tab, its identity and permissions panel (sign-in settings, managed
-identities, role assignments, B2C), and your own display names for resources.
+SSH server management, identity and permissions management (sign-in settings, managed
+identities, role assignments, B2C), and custom resource display names.
+
+## Attribution and licensing
+
+See [NOTICE.md](NOTICE.md) for third-party attribution and licensing information.

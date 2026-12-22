@@ -1,6 +1,6 @@
 # Notice
 
-Vigil is modelled on [Lamplighter](https://github.com/ChadHoldens/Lamplighter) by Chad Holden:
+Vigil is modelled on Lamplighter by Chad Holden:
 its health rules, its Resource Graph and Application Insights queries, and the way it treats
 Azure access were ported from Lamplighter's Rust source to C#, and the page was rebuilt in React.
 Lamplighter is released under the MIT License, reproduced below as that licence requires.
